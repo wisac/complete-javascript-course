@@ -4,8 +4,8 @@
   "description": "",
   "main": "script.js",
   "scripts": {
-    "start": "parcel index.html",
-    "build": "parcel build index.html"
+    "start": "node init && parcel index.html",
+    "build": "node init && parcel build index.html"
   },
   "author": "Jonas",
   "license": "ISC",
